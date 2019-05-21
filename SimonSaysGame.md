@@ -1,0 +1,1 @@
+This program is the Simon Says game for android. It's one of the first tests in Android that I do in class and it worked quite well for being the first one. It's quite simple and I used Android Native.
